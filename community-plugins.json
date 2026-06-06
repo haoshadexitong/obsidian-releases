@@ -31372,5 +31372,13 @@
     "author": "Christophy",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Read, comment on, and approve/request-changes on GitHub issues & PRs inside Obsidian. GitHub stays the source of truth.",
     "repo": "christophy/obsidian-github-review"
+  },
+  {
+    "id": "sticky-popout-notes",
+    "name": "Sticky Popout Notes",
+    "author": "BIG_GOOSE",
+    "description": "Open Markdown notes as lightweight sticky pop-out windows.",
+    "repo": "haoshadexitong/sticky-popout-notes"
   }
 ]
+
